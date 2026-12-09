@@ -1,0 +1,50 @@
+/* RESTORE (Oct 16 2026 ~1:45 AM ET, Ki 1:37/1:38 AM: "go back to the original"). 1167a35d look; small fixes only. */
+/* home cards: original cards, the era lettering Ki liked sits in the label */
+.wcard .lbl b.ti{display:block;line-height:0;font-size:0}
+.wcard .lbl b.ti .tart-img{display:block;max-width:100%;max-height:46px;width:auto;height:auto;margin:0 0 2px}
+.wcard.new .lbl b,.wcard[href$="just-doin-me"] .lbl b{font-family:'Rye',Georgia,serif!important;text-transform:none!important;letter-spacing:.5px}
+/* home section titles: thinner slime, readable */
+h2.sec.hart{text-align:center;line-height:0;font-size:0;margin:0 0 12px}
+h2.sec.hart .tart-img{display:block;margin:0 auto;max-width:100%;max-height:58px;width:auto;height:auto;filter:drop-shadow(0 3px 8px rgba(0,0,0,.4))}
+/* Just Doin Me: readable title case, no blackletter */
+.world.tex-bandana .w-title{font-family:'Rye',Georgia,serif!important;text-transform:none!important;letter-spacing:1px;font-size:clamp(40px,11.5vw,84px)!important;line-height:1.05!important}
+/* Nudy in his own words, under each era title */
+.w-quote{margin:12px auto 0;max-width:560px;padding:0 6px;text-align:center}
+.w-quote p{margin:0;font-size:16.5px;line-height:1.45;font-style:italic;color:var(--ink)}
+.w-quote cite{display:block;margin-top:6px;font-style:normal;font-size:12.5px;letter-spacing:.06em;opacity:.8}
+.w-quote cite a{color:inherit}
+/* Gumbo: the page sits on the album's own table (paisley cloth + the spread), sharp, not blurred */
+.world.era-gumbo{background:transparent!important}
+.world.era-gumbo::before{display:none!important}
+.gtable{position:fixed;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(180deg,rgba(28,10,3,.40) 0%,rgba(28,10,3,.62) 40%,rgba(28,10,3,.80) 100%),url(img/cover-gumbo.webp) center 62%/cover no-repeat}
+.world.era-gumbo .facts,.world.era-gumbo .tracks .ktrk,.world.era-gumbo .wgame,.world.era-gumbo .cap{background-color:rgba(30,12,4,.82)}
+.world.era-gumbo .w-title{text-shadow:0 2px 0 #1a0d04,0 4px 18px rgba(0,0,0,.85)}
+
+
+/* links page: gooey slime buttons (Ki: "them titles look plain… need to look like slime") */
+#links .links a{position:relative;background:linear-gradient(180deg,#b6ff5c 0%,#39ff14 38%,#1a9a00 100%)!important;color:#062600!important;border:0!important;border-radius:18px 18px 22px 22px!important;font-weight:900;text-shadow:0 1px 0 rgba(255,255,255,.45);box-shadow:inset 0 3px 6px rgba(255,255,255,.55),inset 0 -6px 10px rgba(0,60,0,.45),0 6px 14px rgba(0,0,0,.55)!important;overflow:visible}
+#links .links a::before{content:"";position:absolute;left:8%;top:5px;width:30%;height:6px;border-radius:6px;background:rgba(255,255,255,.55);filter:blur(1px)}
+#links .links a{isolation:isolate;z-index:0}
+#links .links a::before{z-index:-1}
+#links .links{row-gap:16px}
+
+.wcard .lbl img.tart-img{aspect-ratio:auto!important;object-fit:contain!important;width:auto!important}
+.tracks .ktrk{padding:7px 12px;border-radius:999px;border:2px solid var(--acc);font-weight:600;font-size:14px;background:rgba(0,0,0,.18);color:var(--ink);font-family:inherit}
+.world.era-gumbo .tracks .ktrk{background:rgba(30,12,4,.82)}
+/* Just Doin Me lettering readable everywhere (countdown box too) */
+.count h3,.chrome-bl{font-family:'Rye',Georgia,serif!important;text-transform:none!important;letter-spacing:1px}
+
+/* era nav logo = crop of that era's own logo art (Ki 2:02 AM Oct 16 2026) */
+html[data-era] .bar .brand{display:block;flex:none;height:34px;font-size:0;line-height:0;color:transparent;overflow:hidden;background:center/contain no-repeat;border-radius:6px;filter:drop-shadow(0 0 6px color-mix(in srgb,var(--era-acc) 70%,transparent));text-decoration:none}
+html[data-era="slimeball"] .bar .brand{background-image:url(img/nav/slimeball.webp?v=1);width:49px}
+html[data-era="nudy-land"] .bar .brand{background-image:url(img/nav/nudy-land.webp?v=1);width:119px}
+html[data-era="slimerre"] .bar .brand{background-image:url(img/nav/slimerre.webp?v=1);width:48px}
+html[data-era="anyways"] .bar .brand{background-image:url(img/nav/anyways.webp?v=1);width:51px}
+html[data-era="dr-ev4l"] .bar .brand{background-image:url(img/nav/dr-ev4l.webp?v=1);width:45px}
+html[data-era="rich-shooter"] .bar .brand{background-image:url(img/nav/rich-shooter.webp?v=1);width:132px}
+html[data-era="ea-monster"] .bar .brand{background-image:url(img/nav/ea-monster.webp?v=1);width:62px}
+html[data-era="gumbo"] .bar .brand{background-image:url(img/nav/gumbo.webp?v=1);width:46px}
+html[data-era="slimerre-2"] .bar .brand{background-image:url(img/nav/slimerre-2.webp?v=1);width:109px}
+html[data-era="paradise"] .bar .brand{background-image:url(img/nav/paradise.webp?v=1);width:132px}
+html[data-era="just-doin-me"] .bar .brand{background-image:url(img/nav/just-doin-me.webp?v=1);width:57px}
+html[data-era="faded-in-the-booth"] .bar .brand{background-image:url(img/nav/faded-in-the-booth.webp?v=1);width:132px}

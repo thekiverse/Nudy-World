@@ -1,0 +1,18 @@
+/* slcloud.css (Ki 2:28 PM Oct 19: "Everywhere this logo is add the white cloud around it like you did the title card so you can see it")
+   The real Sli'merre title (img/t/slimerre-title.webp, unaltered) sits on a solid white puffy cloud, matching the Sunflower Seeds title card.
+   v2 (Ki 2:43 PM: "pull that off the album"): cloud = img/t/slimerre-cloud.webp, the real painted cloud around the title on the Sli'merre cover, feathered soft edges, no shadow. Same box as v1. */
+img.t-title[src*="/slimerre-title"],img.cl-ttl[src*="/slimerre-title"]{
+  box-sizing:border-box!important;
+  background:url(img/t/slimerre-cloud.webp?v=2) center/100% 100% no-repeat!important;
+  padding:12.1% 10.2% 12.9%!important;
+  height:auto!important;aspect-ratio:auto!important;max-height:none!important;
+  object-fit:contain!important;border-radius:0!important;
+  filter:none!important;
+  overflow:visible!important}
+/* the classic game-over card: a little cloud above the result, never wider than the card */
+.cl-end img.cl-ttl[src*="/slimerre-title"]{width:min(78%,230px)!important;max-width:78%!important;margin:0 auto 6px!important}
+/* v4 (Ki 3:03 PM Oct 19: "I did like how Sli'merre looked without the cloud on that part... that's the only spot... make the title bigger"; 3:04 "keep the black, like you had it at first").
+   HOME Sli'merre world tile ONLY: no cloud, the real logo naked on the black strip, as big as the card allows (full card width; the strip grows with it on wide screens). Cloud stays everywhere else. */
+.wcard[href="#/world/slimerre"] .lbl{padding:8px 3px!important}
+.wcard[href="#/world/slimerre"] .lbl b.ti{height:auto!important;min-height:66px}
+.wcard[href="#/world/slimerre"] .lbl b.ti img.t-title[src*="/slimerre-title"]{background:none!important;padding:0!important;width:100%!important;height:auto!important;max-height:none!important;max-width:100%!important;aspect-ratio:960/266!important;object-fit:contain!important;filter:none!important;border-radius:0!important}
