@@ -1,0 +1,25 @@
+/* GAMES UX fix (Nov 4 2026, Ki 11:10 AM: "put that shit on top at the very top... after the first click erase that"). How-to = small banner pinned to the TOP of the game screen; play area stays visible; first tap anywhere starts. */
+.cl-msg.cl-howm{display:flex!important;align-items:flex-start!important;justify-content:center!important;background:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;padding:6px 8px!important;pointer-events:none!important}
+.cl-msg.cl-howm::before,.cl-msg.cl-howm::after{display:none!important}
+.cl-msg.cl-howm .cl-card.cl-howbar{pointer-events:auto!important;display:flex!important;flex-direction:row!important;align-items:center!important;gap:10px!important;width:auto!important;max-width:100%!important;min-width:0!important;max-height:none!important;margin:0!important;padding:5px 5px 5px 12px!important;border-radius:999px!important;background:rgba(0,0,0,.74)!important;border:1px solid color-mix(in srgb,var(--cl-acc,#ffd21f) 60%,transparent)!important;box-shadow:0 4px 14px rgba(0,0,0,.5)!important;overflow:visible!important;transform:none!important;animation:none!important;text-align:left!important}
+.cl-howbar .cl-hbt{display:flex;align-items:center;gap:6px;min-width:0;font:13px/1.15 Anton,Impact,sans-serif;letter-spacing:.04em;color:#fff;text-transform:uppercase}
+.cl-howbar .cl-hbt svg{width:22px;height:22px;flex:none;overflow:visible}
+.cl-howbar .cl-hbt .hr{fill:color-mix(in srgb,var(--cl-acc,#ffd21f) 35%,transparent)}
+.cl-howbar .cl-hbt .hf path{fill:#fff;stroke:#111}
+.cl-hbt.g-tap .hf{animation:clTap 1s ease-in-out infinite}.cl-hbt.g-hold .hf{animation:clHold 1.6s ease-in-out infinite}.cl-hbt.g-lr .hf{animation:clLR 1.4s ease-in-out infinite}.cl-hbt.g-ud .hf{animation:clUD 1.2s ease-in-out infinite}.cl-hbt.g-all .hf,.cl-hbt.g-drag .hf{animation:clAll 2.4s ease-in-out infinite}
+.cl-msg.cl-howm .cl-howbar .cl-go{position:static!important;flex:none!important;display:inline-flex!important;align-items:center;justify-content:center;width:auto!important;min-height:38px!important;height:38px!important;padding:0 18px!important;margin:0!important;font-size:16px!important;border-radius:999px!important;box-shadow:0 0 14px -4px var(--cl-acc,#ffd21f)!important}
+.cl-howbar .nwlb-start,.cl-howbar h3,.cl-howbar p,.cl-howbar .cl-hintc{display:none!important}
+.cl-ov.on .cl-hint{display:none!important}
+/* DOM games (Whack, Gumbo, Guess, Bar, Snake): the Start card becomes the same top banner */
+#gstage .gmsg.gmsg-howbar{position:absolute!important;inset:auto!important;top:6px!important;left:8px!important;right:8px!important;bottom:auto!important;height:auto!important;max-height:none!important;flex-direction:row!important;flex-wrap:nowrap!important;align-items:center!important;justify-content:space-between!important;gap:10px!important;padding:5px 5px 5px 12px!important;background:rgba(0,0,0,.76)!important;border:1px solid var(--gacc,#7cff3a)!important;border-radius:999px!important;box-shadow:0 4px 14px rgba(0,0,0,.5)!important;z-index:40!important;overflow:visible!important;text-align:left!important}
+#gstage .gmsg-howbar h4,#gstage .gmsg-howbar .nwlb-start{display:none!important}
+#gstage .gmsg-howbar p{margin:0!important;max-width:none!important;min-width:0;font:13px/1.15 Anton,Impact,sans-serif!important;letter-spacing:.03em;text-transform:uppercase;color:#fff!important;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+#gstage .gmsg-howbar p br{display:none}#gstage .gmsg-howbar p small{font:inherit!important;color:#cfcfcf;margin-left:4px}
+#gstage .gmsg-howbar .btn{flex:none!important;min-height:38px!important;height:38px;padding:0 18px!important;font-size:16px!important;margin:0!important;border-radius:999px!important;white-space:nowrap}
+/* LEVEL cards (DOM games): a band at the top, no dimming over the board */
+#gstage .nwlv-o,.nwlv-o{align-items:flex-start!important;background:none!important}
+.nwlv-o .nwlv-band{padding:6px 10px 9px!important}
+.nwlv-o .nwlv-band .t2{font-size:clamp(26px,8.5vw,40px)!important}
+/* PARADISE DIVE (Ki 11:19 AM Nov 4): bigger, thumb-easy tap button on the right; stick and button stay in the control deck below the water */
+.cl-ov[data-clk="pdive"] .cl-pad .c{width:108px!important;height:108px!important;min-width:108px!important;border-radius:50%!important;font-size:15px!important}
+.cl-ov[data-clk="pdive"] .cl-pad .c svg{width:34px!important;height:34px!important}

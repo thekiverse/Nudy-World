@@ -1,0 +1,17 @@
+/* nw-seek.css (Ki 11:13 AM Nov 4 2026: slider bar on the music player). Same glossy slime-green-on-black look as nw-player.css. */
+.nwp-seek{display:none;align-items:center;gap:8px;box-sizing:border-box;width:330px;max-width:calc(100vw - 16px - env(safe-area-inset-left,0px) - env(safe-area-inset-right,0px));height:44px;margin:0 0 6px;padding:0 14px;border-radius:999px;border:1.5px solid #7cff3a;color:#b6ff8a;background:#050805;background:linear-gradient(180deg,#22361a 0%,#0a1209 46%,#000 54%,#000 100%);box-shadow:0 0 14px rgba(124,255,58,.35),0 6px 18px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.28);font:12px/1 var(--ui,Anton,Impact,sans-serif);letter-spacing:.5px}
+.nwp.is-open .nwp-seek{display:flex;animation:nwpIn .18s ease-out}
+.nwp-se,.nwp-sd{flex:none;min-width:30px;font-variant-numeric:tabular-nums;color:#b6ff8a}
+.nwp-sd{text-align:right}
+.nwp-st{position:relative;flex:1 1 auto;height:44px;cursor:pointer;touch-action:none;-webkit-user-select:none;user-select:none;outline:none}
+.nwp-sr{position:absolute;left:0;right:0;top:50%;height:6px;margin-top:-3px;border-radius:3px;background:rgba(124,255,58,.18);box-shadow:inset 0 1px 2px rgba(0,0,0,.7);overflow:hidden}
+.nwp-sf{height:100%;width:0;border-radius:3px;background:linear-gradient(90deg,#3fa612,#7cff3a);box-shadow:0 0 8px rgba(124,255,58,.6)}
+.nwp-sk{position:absolute;top:50%;left:0;width:20px;height:20px;margin:-10px 0 0 -10px;border-radius:50%;background:radial-gradient(110% 80% at 50% 10%,#e4ffcf 0%,#9dff63 32%,#5fd61f 70%,#3fa612 100%);box-shadow:0 0 10px rgba(124,255,58,.7),0 2px 4px rgba(0,0,0,.6);transition:transform .12s}
+.nwp-seek.drag .nwp-sk{transform:scale(1.25)}
+.nwp-st:focus-visible .nwp-sk{outline:2px solid #fff;outline-offset:2px}
+.nwp:not(.has-seek) .nwp-st{opacity:.45;pointer-events:none}
+.nwp-mini{position:relative;overflow:hidden}
+.nwp-ml{position:absolute;left:14px;right:14px;bottom:3px;height:2px;border-radius:2px;background:#7cff3a;opacity:.85;transform-origin:left center;transform:scaleX(0);pointer-events:none;box-shadow:0 0 4px rgba(124,255,58,.7)}
+.nwp:not(.has-seek) .nwp-ml{display:none}
+html[data-era="just-doin-me"] .nwp-sf,html[data-era="just-doin-me"] .nwp-ml{background:#b00000;box-shadow:0 0 6px rgba(176,0,0,.7)}
+@media (min-width:821px){.nwp-seek{width:380px}}

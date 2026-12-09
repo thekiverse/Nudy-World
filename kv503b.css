@@ -1,0 +1,26 @@
+
+/* ===== Round 2 (KV-503 #6/22, #4/26, #3, #8, #24) ===== */
+/* 6/22: Just Doin Me title = the real cover lettering (cut from the album art, transparent) */
+.jdm-cov{display:block;height:auto;margin:0 auto;filter:drop-shadow(0 3px 6px rgba(0,0,0,.55))}
+.wcard .lbl b.jdmt{line-height:0!important;font-size:0!important}
+.wcard .lbl b.jdmt .jdm-cov{display:block;aspect-ratio:auto!important;object-fit:contain!important;width:auto!important;height:auto!important;max-height:66px!important;max-width:92%!important;margin:0 auto!important;border-radius:0!important}
+@media(max-width:719px){.wcard .lbl b.jdmt .jdm-cov{max-height:54px!important}}
+.world .w-title.jdm-h1,.count h3.jdm-h3{background:none!important;-webkit-text-fill-color:initial!important;color:inherit!important;line-height:0!important;font-size:0!important;text-shadow:none!important}
+.world .w-title.jdm-h1 .jdm-cov{width:min(88%,600px)}
+.count h3.jdm-h3{margin:4px 0 6px}
+.count h3.jdm-h3 .jdm-cov{width:min(86%,470px)}
+/* 4/26 (paisley border): Ki 7:25 AM Oct 17 took it OFF Just Doin Me (card, world, countdown, Nightmare card). Gumbo keeps its paisley (Ki 7:33 AM). */
+.count,.nnm{border-radius:18px!important;box-shadow:0 10px 34px rgba(0,0,0,.55)!important}
+/* Oct 17 10:09 PM: Ki took the paisley PAGE border off Gumbo too ("take the page border off"); the album background stays (restore.css .gtable). */
+
+/* 24: Rich Shooter title = the album's brushed-gold metal, with a moving shine and sparkles */
+.wcard[href$="rich-shooter"] .lbl b.ti,.era-rich-shooter .w-title.ti{position:relative;width:fit-content;margin-left:auto;margin-right:auto;isolation:isolate}
+.wcard[href$="rich-shooter"] .lbl b.ti::after,.era-rich-shooter .w-title.ti::after{content:"";position:absolute;inset:0;pointer-events:none;-webkit-mask:url(img/t/rich-shooter-title.webp?v=10) center/contain no-repeat;mask:url(img/t/rich-shooter-title.webp?v=10) center/contain no-repeat;background:linear-gradient(105deg,transparent 0%,transparent 38%,rgba(255,250,215,.95) 48%,rgba(255,255,255,1) 50%,rgba(255,236,160,.9) 52%,transparent 62%,transparent 100%) 0 0/300% 100% no-repeat;mix-blend-mode:screen;animation:kvshine 3.2s ease-in-out infinite}
+@keyframes kvshine{0%{background-position:100% 0}60%,100%{background-position:0% 0}}
+.wcard[href$="rich-shooter"] .lbl b.ti::before,.era-rich-shooter .w-title.ti::before{content:"";position:absolute;inset:-6% -4%;pointer-events:none;z-index:2;background:
+ radial-gradient(circle at 12% 22%,#fff 0 1.5px,rgba(255,240,170,.8) 2.5px,transparent 6px),radial-gradient(circle at 46% 12%,#fff 0 1.5px,rgba(255,240,170,.8) 2.5px,transparent 7px),
+ radial-gradient(circle at 78% 30%,#fff 0 1.5px,rgba(255,240,170,.8) 2.5px,transparent 6px),radial-gradient(circle at 30% 78%,#fff 0 1.5px,rgba(255,240,170,.8) 2.5px,transparent 6px),
+ radial-gradient(circle at 64% 70%,#fff 0 1.5px,rgba(255,240,170,.8) 2.5px,transparent 6px),radial-gradient(circle at 90% 82%,#fff 0 1.5px,rgba(255,240,170,.8) 2.5px,transparent 6px);
+ animation:kvsparkle 1.6s steps(1) infinite}
+@keyframes kvsparkle{0%{opacity:1;transform:scale(1)}25%{opacity:.25;transform:scale(.96)}50%{opacity:.9;transform:scale(1.02) rotate(.5deg)}75%{opacity:.4;transform:scale(.98)}}
+@media (prefers-reduced-motion:reduce){.wcard[href$="rich-shooter"] .lbl b.ti::after,.wcard[href$="rich-shooter"] .lbl b.ti::before,.era-rich-shooter .w-title.ti::after,.era-rich-shooter .w-title.ti::before{animation:none}}

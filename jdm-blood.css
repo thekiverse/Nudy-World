@@ -1,0 +1,26 @@
+/* jdm-blood.css (Ki 10:22 PM Oct 20 2026: "Instead of green slime make red blood for JDM WORLD").
+   JDM world page ONLY (html[data-era="just-doin-me"]); every rule skips the game overlay (#gover) so games stay untouched.
+   Blood = the Slimeball drip palette (fix790s RD) + deep glossy red #6b0000 -> #b00000 with a wet highlight. Revert = drop the jdm-blood tags. */
+html[data-era="just-doin-me"]{
+ --bl-gloss:radial-gradient(120% 62% at 50% -8%,rgba(255,255,255,.55) 0,rgba(255,220,214,.14) 52%,rgba(255,255,255,0) 54%),linear-gradient(180deg,#d8261c 0%,#b00000 30%,#8a0006 60%,#6b0000 84%,#3d0000 100%);
+ --bl-text:linear-gradient(180deg,#ffd9d2 0%,#ff6a58 15%,#d81810 34%,#b00000 56%,#7a0004 80%,#4a0000 100%)}
+/* wet blood body: buttons (JOIN, downloads) */
+html[data-era="just-doin-me"] body .nw-gloss-b.nw-gloss-b.nw-gloss-b:not(#gover *){background-image:var(--bl-gloss)!important;background-color:#8a0006!important;border-color:#3d0000!important;
+ box-shadow:inset 0 1px 1px rgba(255,255,255,.7),inset 0 -4px 7px rgba(40,0,0,.65),inset 0 0 0 1px rgba(60,0,0,.55),0 3px 10px rgba(0,0,0,.5),0 0 14px rgba(200,12,12,.32)!important}
+html[data-era="just-doin-me"] body .nw-gloss-b.nw-gloss-w.nw-gloss-w:not(#gover *),
+html[data-era="just-doin-me"] body .nw-gloss-b.nw-gloss-w:not(#gover *) *{text-shadow:0 1px 1px rgba(40,0,0,.95),0 0 8px rgba(60,0,0,.55)!important}
+/* outlined buttons: search, menu, carousel arrows, player button, DM link */
+html[data-era="just-doin-me"] body .nw-gloss-o.nw-gloss-o:not(#gover *){border-color:rgba(176,0,0,.8)!important;
+ box-shadow:inset 0 1px 0 rgba(255,170,160,.22),0 0 0 1px rgba(70,0,0,.55),0 0 12px rgba(200,20,20,.28)!important}
+html[data-era="just-doin-me"] body .nw3-sbtn:not(#gover *),html[data-era="just-doin-me"] body .nwmenu-btn:not(#gover *){color:#ffd2cb!important;-webkit-text-fill-color:#ffd2cb!important}
+html[data-era="just-doin-me"] body .nwp-fab:not(#gover *) i{background-color:#b00000!important}
+/* glows on the NEW ALBUM pill and the big white button */
+html[data-era="just-doin-me"] #app .chip{box-shadow:0 0 14px rgba(200,12,12,.45)!important}
+html[data-era="just-doin-me"] #app .btn.w{box-shadow:0 0 0 3px #000,0 0 22px rgba(200,12,12,.45)!important}
+/* glossy title word (SOCIAL PACK) */
+html[data-era="just-doin-me"] body .f639-tl.f639-tl.f639-tl:not(#gover *){background-image:var(--bl-text)!important;color:#b00000!important;
+ filter:drop-shadow(0 1px 0 rgba(40,0,0,.95)) drop-shadow(0 3px 3px rgba(0,0,0,.6)) drop-shadow(0 0 10px rgba(200,20,20,.3))!important}
+/* the falling drips behind title words: blood instead of slime */
+html[data-era="just-doin-me"] body .k761:not(#gover *)>s,html[data-era="just-doin-me"] body .k761.l761:not(#gover *)>s{--c0:#ff9a8a;--c1:#c8120e;--c2:#8c0508;--c3:#5c0003;--c4:#2a0000}
+/* footer links */
+html[data-era="just-doin-me"] footer .nwshop-f,html[data-era="just-doin-me"] body .nwdm:not(#gover *){color:#ff6b5e!important;-webkit-text-fill-color:#ff6b5e!important;border-color:#b00000!important}

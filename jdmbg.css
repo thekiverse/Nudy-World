@@ -1,0 +1,22 @@
+/* Oct 19 2026 3:30 PM (Ki 3:12 PM): LIVE = NUDY WORLD flyer (img/jdm-flyer-nw*.webp): the flyer's own chrome title letters re-set to read NUDY WORLD, ribbon reads COME TO MY WORLD. Used on the JDM world page full-screen background (anchored top so NUDY WORLD shows under the header) and the era .e2-band. The home countdown card keeps version B (img/jdm-flyer-clean-b*.webp, no flyer title) because the card's own JUST DOIN ME logo sits exactly where the flyer title lands. */
+/* LIVE = version B (flyer title removed too; version A with the NUDY'S NIGHTMARE title kept = img/jdm-flyer-clean.webp / -m.webp, swap the "-b" off to use it).
+   Oct 19 2026 2:50 PM (Ki 2:35 PM: "I want the same background as the Vixen bar... his Medusa head, the city background, no words,
+   and the logo and everything exactly how it is on the flyer... no little ugly flowers"; 2:39 PM: every snake stays, only the plain words come off).
+   Background = the official Nudy's Nightmare / Villains & Vixens Ball flyer re-rendered clean from the original file: Medusa head, skyline,
+   red smoke, snakes, cherubs, bandana border and the JUST DOIN ME logo untouched; only the text lines removed and filled with the flyer's own
+   bandana red (img/jdm-flyer-clean-b*.webp). Replaces the snake-print tile (jdm-bandana-tile.webp, no longer used). No smoke-blur layer.
+   Scope: home countdown card, JDM world page background + its countdown card, era page .e2-band. Games keep the album cover look. */
+.count{background:linear-gradient(180deg,rgba(18,0,3,.42) 0%,rgba(18,0,3,.18) 22%,rgba(18,0,3,.10) 45%,rgba(18,0,3,.38) 70%,rgba(10,0,2,.78) 100%),url(img/jdm-flyer-clean-b-m.webp?v=1) center 46%/cover no-repeat,#3a0609!important}
+.count::after{display:none!important;animation:none!important}
+.count .k,.count .jdm-sub,.count p,.count small,.count .drop,.count .when{text-shadow:0 1px 3px #000,0 2px 12px rgba(0,0,0,.85)}
+.world.era-just-doin-me,.world.tex-bandana{background:#3a0609!important}
+.world.era-just-doin-me::before,.world.tex-bandana::before{content:""!important;position:fixed!important;inset:0!important;z-index:0!important;opacity:1!important;pointer-events:none!important;background:linear-gradient(180deg,rgba(18,0,3,.30) 0%,rgba(18,0,3,.08) 30%,rgba(18,0,3,.12) 60%,rgba(10,0,2,.55) 100%),url(img/jdm-flyer-nw-m3.webp?v=1) center top/cover no-repeat,#3a0609!important;filter:none!important}
+.world.era-just-doin-me::after,.world.tex-bandana::after{display:none!important;animation:none!important}
+/* world page: the countdown card is a light dark tint over the same flyer behind it (no second copy, no glass blur) */
+.world.tex-bandana .count,.world.era-just-doin-me .count{background:linear-gradient(180deg,rgba(18,0,3,.30),rgba(18,0,3,.45))!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
+.e2-band{background:linear-gradient(180deg,rgba(18,0,3,.30) 0%,rgba(18,0,3,.08) 30%,rgba(18,0,3,.12) 60%,rgba(10,0,2,.55) 100%),url(img/jdm-flyer-nw-m3.webp?v=1) center 42%/cover no-repeat,#3a0609!important;animation:none!important;filter:none!important}
+@media(min-width:720px){
+ .count{background:linear-gradient(180deg,rgba(18,0,3,.42) 0%,rgba(18,0,3,.18) 22%,rgba(18,0,3,.10) 45%,rgba(18,0,3,.38) 70%,rgba(10,0,2,.78) 100%),url(img/jdm-flyer-clean-b.webp?v=1) center 46%/cover no-repeat,#3a0609!important}
+ .world.era-just-doin-me::before,.world.tex-bandana::before{background:linear-gradient(180deg,rgba(18,0,3,.30) 0%,rgba(18,0,3,.08) 30%,rgba(18,0,3,.12) 60%,rgba(10,0,2,.55) 100%),url(img/jdm-flyer-nw3.webp?v=1) center top/cover no-repeat,#3a0609!important}
+ .e2-band{background:linear-gradient(180deg,rgba(18,0,3,.30) 0%,rgba(18,0,3,.08) 30%,rgba(18,0,3,.12) 60%,rgba(10,0,2,.55) 100%),url(img/jdm-flyer-nw3.webp?v=1) center 38%/cover no-repeat,#3a0609!important}
+}

@@ -1,0 +1,31 @@
+/* JUST DOIN ME — big album showcase, home page (Websites by Ki, Oct 28 2026). Additive only. */
+.jdma{margin:0 0 28px;border-radius:20px;overflow:hidden;background:linear-gradient(160deg,#1a0304,#3d090b 55%,#000);border:1px solid rgba(255,255,255,.12);box-shadow:0 18px 50px -18px #000,0 0 60px -20px #e9152180}
+.jdma-top{display:flex;gap:18px;padding:20px 18px 6px;align-items:flex-start;flex-wrap:wrap}
+.jdma-cov{flex:0 0 auto;width:150px;height:150px;border-radius:14px;overflow:hidden;box-shadow:0 10px 30px -8px #000,0 0 0 2px rgba(255,255,255,.85),0 0 0 4px #e91521}
+.jdma-cov img{width:100%;height:100%;object-fit:cover;display:block}
+.jdma-h{flex:1;min-width:200px}
+.jdma-badge{display:inline-flex;align-items:center;gap:6px;font:800 12px/1 Anton,Impact,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#fff;background:#e91521;padding:5px 10px;border-radius:999px;box-shadow:0 0 16px -2px #e91521;margin-bottom:8px}
+.jdma-badge i{width:7px;height:7px;border-radius:50%;background:#fff;box-shadow:0 0 8px #fff;display:inline-block;animation:jdmaPulse 1.4s ease-in-out infinite}
+@keyframes jdmaPulse{50%{opacity:.3;transform:scale(.7)}}
+.jdma-k{font:400 11px/1 Anton,Impact,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#ffb3b8;opacity:.9;margin:0 0 2px}
+.jdma h2.jdma-ttl{font-family:UnifrakturMaguntia,Anton,Impact,sans-serif;font-size:clamp(30px,7vw,46px);line-height:1;margin:0 0 6px;color:#fff;text-shadow:0 2px 0 #000,0 0 22px #e9152190}
+.jdma-rel{font:400 13px/1.4 system-ui,sans-serif;color:#f2d9da;opacity:.92;margin:0 0 12px}
+.jdma-btns{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 4px}
+.jdma-btns a{display:inline-flex;align-items:center;gap:7px;padding:10px 16px;border-radius:999px;font:700 13px/1 system-ui,sans-serif;letter-spacing:.01em;text-decoration:none;white-space:nowrap}
+.jdma-btns a.p-ytm{background:#fff;color:#0f0f0f}
+.jdma-btns a.p-am{background:linear-gradient(135deg,#fa5c7c,#fa233b);color:#fff}
+.jdma-btns a.p-sp{background:#1ed760;color:#06120a}
+.jdma-btns a:active{transform:scale(.97)}
+.jdma-world{display:inline-block;margin:10px 18px 0;font:700 13px/1 Anton,Impact,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.35);padding:9px 16px;border-radius:999px}
+.jdma-world:active{transform:scale(.97)}
+.jdma-hint{font:400 12px/1.4 system-ui,sans-serif;color:#ffb3b8;opacity:.85;margin:0 0 8px}
+.jdma-tl{margin:16px 18px 20px;padding:12px 4px 2px;border-top:1px solid rgba(255,255,255,.12)}
+.jdma-tl h3{margin:10px 10px 8px;font:400 13px/1 Anton,Impact,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#ffb3b8}
+.jdma-grid{display:grid;grid-template-columns:1fr 1fr;gap:2px 10px;padding:0 10px}
+button.jdma-trk{display:flex;align-items:baseline;gap:8px;width:100%;padding:9px 4px;font:400 13.5px/1.25 system-ui,sans-serif;color:#fff;border:0;border-bottom:1px solid rgba(255,255,255,.06);background:none;text-align:left;cursor:pointer;-webkit-appearance:none;appearance:none;margin:0;-webkit-tap-highlight-color:transparent}
+.jdma-trk b{font:400 11px/1 Anton,Impact,sans-serif;color:#e9152190;min-width:16px}
+.jdma-trk i{font-style:normal;font-size:9px;color:#e91521;margin-left:auto;flex:0 0 auto}
+.jdma-trk.wait{opacity:.55}
+.jdma-trk:active{transform:scale(.98)}
+@media (max-width:480px){.jdma-grid{grid-template-columns:1fr}}
+@media (max-width:420px){.jdma-top{padding:16px 14px 4px}.jdma-cov{width:110px;height:110px}.jdma-world{margin-left:14px}.jdma-tl{margin-left:14px;margin-right:14px}}

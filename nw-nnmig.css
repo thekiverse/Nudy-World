@@ -1,0 +1,10 @@
+/* nw-nnmig.css (Ki 6:25 PM Oct 23 2026): IG link card inside the Nudy's Nightmare event card (.nnm), after the
+   Wed Oct 28 detail grid. Matches the card's red/white treatment (see .nnm-full, .nnm-d). Websites by Ki. */
+.nnm-ig{position:relative;z-index:1;margin:14px auto 0;max-width:260px}
+.nnm-igp{display:block;position:relative;border-radius:14px;overflow:hidden;box-shadow:0 8px 28px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.22);text-decoration:none}
+.nnm-igp img{display:block;width:100%;height:auto}
+.nnm-igplay{position:absolute;top:44%;left:50%;transform:translate(-50%,-50%);width:50px;height:50px;border-radius:50%;background:rgba(0,0,0,.55);border:2px solid #fff;color:#fff;font:400 19px/46px system-ui,-apple-system,sans-serif;text-align:center;text-indent:3px;pointer-events:none}
+.nnm-igtag{display:block;text-align:center;background:#b30000;color:#fff;font:800 12px/1 system-ui,-apple-system,sans-serif;letter-spacing:.08em;padding:9px 8px}
+.nnm-igcred{margin:8px 2px 0;font:500 11.5px/1.4 system-ui,-apple-system,sans-serif;color:#f3caca;text-align:center}
+.nnm-igcred a{color:#fff;text-decoration:underline}
+@media (min-width:900px){.nnm-ig{max-width:300px}}

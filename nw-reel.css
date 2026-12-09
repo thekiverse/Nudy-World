@@ -1,0 +1,29 @@
+/* nw-reel (Ki 10:33 PM Oct 20 2026): Nudy's own reel for the new single, on the home page right above the album flyer. Websites by Ki. */
+.nwreel{display:block;padding:22px 0 0;margin:0;box-sizing:border-box;width:100%;max-width:100%}
+.nwreel-c{position:relative;border:2px solid #f2f2f2;border-radius:18px;overflow:hidden;background:#000;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 0 22px rgba(255,255,255,.28),0 10px 34px rgba(0,0,0,.55);aspect-ratio:1276/720;isolation:isolate;transform:translateZ(0)}
+.nwreel-c video{display:block;width:100%;height:100%;object-fit:cover;background:#000;border:0;margin:0}
+.nwreel-c::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:1;background:linear-gradient(180deg,rgba(0,0,0,.62) 0%,rgba(0,0,0,0) 34%,rgba(0,0,0,0) 70%,rgba(0,0,0,.55) 100%)}
+.nwreel-t{position:absolute;left:12px;top:10px;z-index:2;pointer-events:none;text-align:left;line-height:1;max-width:calc(100% - 24px)}
+.nwreel-t b{display:block;font-family:Anton,Impact,'Arial Narrow',sans-serif;font-weight:400;font-size:clamp(22px,6.4vw,44px);letter-spacing:.04em;color:#fff;text-shadow:0 2px 0 #000,0 0 12px rgba(0,0,0,.8);white-space:nowrap}
+.nwreel-t small{display:inline-block;margin-top:5px;font:700 clamp(10px,2.7vw,13px)/1 system-ui,-apple-system,sans-serif;letter-spacing:.18em;color:#fff;background:rgba(176,0,0,.9);padding:4px 7px 3px;border-radius:5px}
+.nwreel-snd{position:absolute;left:10px;bottom:10px;z-index:3;appearance:none;-webkit-appearance:none;border:2px solid #fff;background:rgba(0,0,0,.62);color:#fff;border-radius:999px;height:36px;min-width:36px;padding:0 12px;display:flex;align-items:center;gap:6px;font:800 12px/1 system-ui,-apple-system,sans-serif;letter-spacing:.06em;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.nwreel-snd i{font-style:normal;font-size:16px;line-height:1}
+.nwreel-snd:focus-visible,.nwreel-cr:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.nwreel-cr{position:absolute;right:10px;bottom:10px;z-index:3;color:#fff;text-decoration:none;font:700 12px/1 system-ui,-apple-system,sans-serif;background:rgba(0,0,0,.55);padding:8px 10px;border-radius:999px;white-space:nowrap}
+@media (min-width:900px){.nwreel{padding-top:30px}.nwreel-t{left:20px;top:18px}.nwreel-snd{left:16px;bottom:16px;height:42px;font-size:13px}.nwreel-cr{right:16px;bottom:16px;font-size:13px}}
+@media (prefers-reduced-motion:reduce){.nwreel-c video{animation:none}}
+
+/* Oct 21 2026 (Ki 12:34 PM): the top video is now the official "Broke Bitch" music video, a YouTube player that plays on the page.
+   The title + sound button sit in a bar under the player so they never cover YouTube's own controls. */
+.nwreel-yt .nwreel-c{aspect-ratio:auto}
+.nwreel-yt .nwreel-c::after{display:none}
+.nwreel-f{position:relative;width:100%;aspect-ratio:16/9;background:#000}
+.nwreel-f iframe{position:absolute;inset:0;display:block;width:100%;height:100%;border:0;margin:0;background:#000}
+@supports not (aspect-ratio:1/1){.nwreel-f{height:0;padding-top:56.25%}}
+.nwreel-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;background:#000;border-top:2px solid rgba(255,255,255,.14);box-sizing:border-box}
+.nwreel-yt .nwreel-t{position:static;max-width:none;min-width:0;flex:1 1 auto}
+.nwreel-yt .nwreel-t b{font-size:clamp(20px,5.6vw,38px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nwreel-yt .nwreel-snd{position:static;flex:0 0 auto}
+.nwreel-yt .nwreel-t small{white-space:nowrap;letter-spacing:.1em}
+@media (max-width:360px){.nwreel-yt .nwreel-snd span{display:none}.nwreel-yt .nwreel-snd{padding:0 10px}}
+@media (min-width:900px){.nwreel-bar{padding:14px 18px}.nwreel-yt .nwreel-t{left:auto;top:auto}}

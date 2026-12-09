@@ -1,0 +1,27 @@
+/* nw-shop2.css · OFFICIAL MERCH (Oct 19 2026): cut-out shirts laid on the page, slime glow, no boxes */
+.nwm{max-width:1100px;margin:34px auto 26px;padding:0 4px;text-align:center}
+.nwm-k{margin:0;font:400 11px/1.3 var(--ui);letter-spacing:.28em;color:var(--slime)}
+.nwm-h{margin:6px 0 4px;font:400 clamp(40px,12vw,72px)/.95 var(--ui);letter-spacing:1px;color:#fff;text-transform:uppercase;text-shadow:0 3px 0 #000}
+.nwm-h span{color:var(--slime);text-shadow:0 0 18px rgba(124,255,58,.55),0 3px 0 #1a4d00}
+.nwm-sub{margin:4px 0 0;color:#cfd8c8;font-size:15px}
+.nwm-row{display:grid;grid-template-columns:1fr;gap:22px;padding:12px 0 4px}
+.nwm-it{display:flex;flex-direction:column;align-items:center;min-width:0;width:100%;max-width:380px;margin:0 auto}
+.nwm-shirt{position:relative;display:block;width:100%;padding:6% 4% 2%;-webkit-tap-highlight-color:transparent}
+.nwm-shirt::before{content:"";position:absolute;inset:8% 6% 0;border-radius:50%;background:radial-gradient(closest-side,rgba(124,255,58,.38),rgba(124,255,58,.12) 55%,transparent 100%);filter:blur(6px);z-index:0}
+.nwm-shirt img{position:relative;z-index:1;display:block;width:100%;height:auto;transform:rotate(var(--r,0deg));filter:drop-shadow(0 16px 14px rgba(0,0,0,.75));transition:transform .25s ease}
+.nwm-shirt:hover img,.nwm-shirt:focus-visible img{transform:rotate(0deg) scale(1.04)}
+.nwm-n{margin:8px 0 10px;font:400 clamp(22px,6.4vw,30px)/1.05 var(--ui);letter-spacing:.5px;color:#fff;text-transform:uppercase}
+.nwm-go{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;min-width:170px;padding:0 24px;border-radius:999px;background:var(--slime);color:#041a00;font:400 18px/1 var(--ui);letter-spacing:1px;text-decoration:none;box-shadow:0 0 0 3px #000,0 0 22px rgba(124,255,58,.5)}
+.nwm-go:active{transform:translateY(1px)}
+.nwm-sw{display:none}
+.nwm-all{margin:14px 0 0}.nwm-all a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--slime);color:var(--slime);font:400 15px/1 var(--ui);letter-spacing:1px;text-decoration:none}
+@media (min-width:820px){.nwm-row{grid-template-columns:repeat(3,minmax(0,340px));justify-content:center;gap:26px}}
+.nwm-page{max-width:1100px;margin:0 auto;padding:14px 14px 40px}
+.nwm-back{display:inline-flex;align-items:center;min-height:44px;color:var(--slime);font:400 15px/1 var(--ui);letter-spacing:1px;text-decoration:none}
+.nwm-big{margin-top:6px}
+.nwm-grid{display:grid;grid-template-columns:1fr;gap:28px;margin-top:14px}
+.nwm-big .nwm-it{max-width:520px;margin:0 auto;width:100%}
+.nwm-big .nwm-n{font-size:clamp(28px,8vw,40px)}
+@media (min-width:820px){.nwm-grid{grid-template-columns:repeat(3,1fr);gap:30px}}
+.nwm-store{margin:30px 0 0}.nwm-store a{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;border:2px solid var(--slime);color:var(--slime);font:400 18px/1 var(--ui);letter-spacing:1px;text-decoration:none}
+.nwm-note{margin:14px auto 0;max-width:520px;font-size:12px;color:#8a8f86}

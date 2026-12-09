@@ -1,0 +1,14 @@
+/* KV-503 · Ki's Nudy World critique (Oct 17 2026). Surgical overrides, loaded last. */
+/* 1 + 5 + 7: world cards: no small type labels, centered bigger titles, nothing clipped */
+.wcard .lbl small{display:none!important}
+.wcard .lbl{display:flex!important;align-items:center;justify-content:center;text-align:center;min-height:92px;padding:12px 8px 14px!important;overflow:visible}
+.wcard .lbl b{width:100%;text-align:center;font-size:30px!important;line-height:1.32!important;padding-top:3px;overflow:visible}
+.wcard .lbl b.ti{line-height:0!important;font-size:0!important;padding:0}
+.wcard .lbl b.ti .tart-img{max-height:66px!important;max-width:96%!important;margin:0 auto!important}
+@media(max-width:719px){.wcard .lbl{min-height:74px;padding:10px 6px 12px!important}.wcard .lbl b{font-size:24px!important}.wcard .lbl b.ti .tart-img{max-height:52px!important}}
+/* 23: Dr. Ev4l world is black and red (was teal) */
+html[data-era="dr-ev4l"] body{background:#050505!important}
+.world.era-dr-ev4l{--bg:#050505;--bg2:#3a0508;background:radial-gradient(120% 55% at 50% -8%,#5a060d 0%,#1c0204 34%,#060606 64%,#050505 100%)!important}
+.world.era-dr-ev4l::before{background:repeating-conic-gradient(from 0deg at 50% -10%,rgba(206,16,30,.17) 0 7deg,transparent 7deg 14deg),radial-gradient(70% 40% at 50% 100%,rgba(160,8,20,.18),transparent)!important}
+.wcard[href$="dr-ev4l"]{--c-bg:#070707!important;border-color:#c0141e!important}
+.wcard[href$="dr-ev4l"] .lbl{background:linear-gradient(180deg,#140204,#050505)!important}

@@ -1,0 +1,15 @@
+/* nw-ig-reel.css — Ki Oct 26 2026 5:40 PM: "Embed this on site" (IG reel De-Be7vMJ7n, "OCTOBER 28" teaser).
+   Scoped to the new Latest Drops tile only; nothing else in styles.css changes. Websites by Ki. */
+/* Sizing fix (Ki QA, Oct 26 ~9:45 PM): full width like its Latest Drops sibling, the Who Dat Is
+   video card, instead of a half-size card orphaned next to an empty grid cell. Reuses the
+   sibling's own grid-column/max-width/play-button values (final.css .dr-c.dr-w, vlogos.css). */
+.dr-c.dr-ig{grid-column:1/-1}
+.dr-c.dr-ig .dr-p{max-width:560px}
+.dr-c.dr-ig .dr-pl{width:54px;height:54px}
+.dr-c.dr-ig .dr-ig-badge{position:absolute;top:8px;left:8px;background:#39ff14;color:#07140a;font:800 11px/1 Anton,Impact,sans-serif;letter-spacing:.06em;padding:4px 8px;border-radius:5px;box-shadow:0 2px 6px rgba(0,0,0,.5);z-index:2}
+/* fallback link under the caption — the one and only link to Instagram besides the tile itself */
+.dr-c.dr-ig .dr-ig-fb{display:block;margin-top:2px;font:600 11px/1.3 system-ui,-apple-system,sans-serif;color:#9fd98a;text-decoration:underline;text-underline-offset:2px}
+/* modal: Instagram's own embed, responsive 9:16 container (reuses the site's existing .nwv lightbox) */
+.nwv.nwv-ig .nwv-f{aspect-ratio:9/16;width:min(380px,92vw);height:auto;max-height:82vh;background:#000;overflow-y:auto;-webkit-overflow-scrolling:touch}
+.nwv.nwv-ig .nwv-f iframe{width:100%;height:100%;min-height:82vh;border:0;display:block}
+.nwv.nwv-ig .nwv-ig-fb{display:inline-block;margin-top:10px;color:#9fd98a;font:600 13px/1.4 system-ui,-apple-system,sans-serif;text-decoration:underline;text-underline-offset:2px}

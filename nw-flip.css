@@ -1,0 +1,13 @@
+/* nw-flip: album cover flip card on world pages that have a back image (JDM first) */
+.nwflip{perspective:1600px;-webkit-perspective:1600px;cursor:pointer;-webkit-tap-highlight-color:transparent;border-radius:14px;outline:none;position:relative;touch-action:manipulation;-webkit-user-select:none;user-select:none}
+.nwflip:focus-visible{outline:3px solid #fff;outline-offset:6px}
+.nwflip-in{position:relative;transform:rotate(-2deg);-webkit-transform-style:preserve-3d;transform-style:preserve-3d;transition:transform .6s cubic-bezier(.25,.8,.25,1)}
+.nwflip.is-flipped .nwflip-in{transform:rotate(-2deg) rotateY(180deg)}
+.nwflip-f{-webkit-backface-visibility:hidden;backface-visibility:hidden;border-radius:14px}
+.nwflip-front{transform:rotateY(0deg);-webkit-transform:rotateY(0deg)}
+.nwflip-back{position:absolute;inset:0;transform:rotateY(180deg);-webkit-transform:rotateY(180deg)}
+.nwflip img.cover,.nwflip img.cover:hover{transform:none;display:block}
+.nwflip-back img{display:block;width:100%;height:100%;aspect-ratio:1;object-fit:cover;border-radius:14px;box-shadow:0 18px 40px rgba(0,0,0,.6);background:#1a0000}
+.nwflip-hint{text-align:center;margin:12px 0 0;font-size:13px;letter-spacing:.06em;opacity:.95;color:#fff;font-weight:700;pointer-events:none;text-shadow:0 1px 3px #000,0 0 10px rgba(0,0,0,.85)}
+@media(hover:hover){.nwflip:hover .nwflip-in{transform:rotate(-1deg) scale(1.015)}.nwflip.is-flipped:hover .nwflip-in{transform:rotate(-1deg) scale(1.015) rotateY(180deg)}}
+@media(prefers-reduced-motion:reduce){.nwflip-in{transition-duration:.25s}}
