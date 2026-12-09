@@ -1,0 +1,9 @@
+/* fix788w (Ki 11:07 PM Oct 19 2026): "That black box still there on the front. Get that off."
+   The box was the full-screen scanline layer (.iscan, mix-blend-mode:multiply) blending over the logo's drip layer (.k761, its own
+   composited box 660px wide running to the bottom of the screen). On a laptop GPU, multiply over that separate layer paints its whole
+   rectangle dark — the box edge Ki saw. Scanlines now blend normally (black lines at the same strength look the same), the entry is its
+   own isolated group, and the drip layers inside it no longer form a separate contained box. Art, drips and text unchanged.
+   Revert = drop the fix788w tags. */
+html body #intro{isolation:isolate}
+html body #intro .iscan{mix-blend-mode:normal!important}
+html body #intro .k761{contain:none!important}

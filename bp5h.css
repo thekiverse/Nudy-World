@@ -1,0 +1,7 @@
+/* bp5h (Ki 4:50 AM Oct 19: "Redo that back ground and remove those flowers"): the Nudy's Nightmare card drops the bandana/flower pattern for a clean deep-red-to-black gradient, info tiles are subtle glass. Flyer image + title untouched. */
+body .nnm{background:radial-gradient(120% 60% at 50% 0%,#64070f 0%,#360309 38%,#150103 72%,#070001 100%)!important;background-image:radial-gradient(120% 60% at 50% 0%,#64070f 0%,#360309 38%,#150103 72%,#070001 100%)!important}
+body .nnm::before,body .nnm::after{background-image:none!important}
+body .nnm-d{gap:10px;margin-top:16px}
+body .nnm-d li{background:linear-gradient(180deg,rgba(255,255,255,.10),rgba(255,255,255,.03));border:1px solid rgba(255,255,255,.18);box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 8px 18px rgba(0,0,0,.35);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border-radius:14px;padding:12px 10px}
+body .nnm-d b{color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.6)}
+body .nnm-d span{color:#ffd9d9}

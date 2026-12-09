@@ -1,0 +1,18 @@
+/* fix762n — Nudy's Nightmare card (Ki, 8:31 PM Oct 19): the flyer IS the card background again.
+   Cleaned flyer = original flyer with the title lettering and the date block filled (sky / red), head untouched.
+   The separate flyer picture inside the card is hidden so nothing shows twice. */
+html body .nnm.nnm{background:#160003 url(img/nightmare-clean762.webp?v=1) center top/cover no-repeat!important;display:flex!important;flex-direction:column;aspect-ratio:37/80;padding:18px 12px 12px!important}
+html body .nnm.nnm>.nnm-fly{display:none!important}
+html body .nnm.nnm .nnm-ttl{background:none!important;padding:0!important;margin:0 auto!important;width:83%;max-width:300px}
+html body .nnm.nnm .nnm-d{margin-top:auto!important;gap:6px!important}
+html body .nnm.nnm .nnm-d li{padding:6px!important;background:rgba(18,0,3,.58)!important;border-radius:10px!important}
+html body .nnm.nnm .nnm-d b{font-size:16px!important}
+html body .nnm.nnm .nnm-d span{font-size:11px!important}
+@media (min-width:700px){
+ html body .nnm.nnm{max-width:640px;margin-left:auto!important;margin-right:auto!important;aspect-ratio:640/900;padding:22px 18px 16px!important}
+ html body .nnm.nnm .nnm-ttl{max-width:380px}
+ html body .nnm.nnm .nnm-d{grid-template-columns:repeat(4,1fr)!important}
+}
+
+/* BB 8:45: Ki wants the middle title gone, only the sky — hide the card's title overlay */
+html body .nnm.nnm .nnm-ttl{display:none!important}

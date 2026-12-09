@@ -1,0 +1,16 @@
+/* fix746.css · Ki 7:45 PM Oct 19 2026: NUDY WORLD logo drips (layer only — the logo image is unchanged). Drip look = fix716's .d716. */
+.w746{position:absolute;pointer-events:none;z-index:3}
+/* chain green, a shade glossier so the drop reads as the logo's own slime letting go (still no lime) */
+.w746 .w746d{--c1:#79d63a;--c2:#2e9410;--c3:#156605;--c4:#083b00}
+.w746i{left:0;top:0;width:100%;height:100%}
+.ilogo-w:not(.set) .w746i{opacity:0}
+.ilogo-w.set .w746i{opacity:1;transition:opacity .4s ease}
+.w746h{animation:float 6s ease-in-out infinite}
+.w746b{left:0;top:0;width:100%;height:100%;z-index:1}
+.w746b .w746d{--s:.34!important}
+@media (min-width:900px){.w746b .w746d{--s:.42!important}}
+html[data-era] .bar a.brand .w746b{display:none}
+/* softer neck top so it melts out of the logo's own drip tip */
+.w746 .w746d i{border-radius:45% 45% 6px 6px/25% 25% 6px 6px}
+/* hero-logo drips fall a little further than title drips before they fade (open space under the logo) */
+@media (prefers-reduced-motion:reduce){.w746h{animation:none}}

@@ -1,0 +1,17 @@
+/* bp4i.css · motion pass (Oct 19 2026) */
+.g-tw{display:block;position:relative;width:min(100%,520px);margin:0 auto;line-height:0}
+.g-tw>img{width:100%!important;margin:0!important}
+.g-host{position:relative}
+.g-shine{position:absolute;inset:0;pointer-events:none;-webkit-mask-size:contain;mask-size:contain;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-position:center;mask-position:center;
+ background:linear-gradient(105deg,transparent 0 38%,rgba(255,255,255,.0) 40%,rgba(255,255,255,.85) 50%,rgba(255,255,255,0) 60%,transparent 62% 100%);background-size:300% 100%;background-position:120% 0;mix-blend-mode:screen;animation:gsh 5.5s cubic-bezier(.4,0,.2,1) 1s infinite}
+.era-rich-shooter .g-shine{background-image:linear-gradient(105deg,transparent 0 38%,rgba(255,236,150,0) 40%,rgba(255,240,170,.95) 50%,rgba(255,236,150,0) 60%,transparent 62% 100%)}
+.era-slimeball .g-shine,.era-ea-monster .g-shine{background-image:linear-gradient(105deg,transparent 0 38%,rgba(120,255,80,0) 40%,rgba(190,255,150,.8) 50%,rgba(120,255,80,0) 60%,transparent 62% 100%)}
+@keyframes gsh{0%{background-position:120% 0}45%,100%{background-position:-20% 0}}
+.g-slime,.g-slime-r{position:fixed;left:0;top:0;width:100vw;z-index:9500;pointer-events:none;will-change:transform;backface-visibility:hidden}
+.g-slime{transform:translate3d(0,-100%,0);animation:gslime .64s linear forwards}
+.g-slime-r{z-index:9501;opacity:0;animation:gslimer .64s linear forwards}
+@keyframes gslime{0%{transform:translate3d(0,-100%,0);animation-timing-function:cubic-bezier(.5,0,.9,.55)}38%{transform:translate3d(0,calc(var(--t) + 16px),0);animation-timing-function:cubic-bezier(.3,0,.4,1)}48%,54%{transform:translate3d(0,var(--t),0);animation-timing-function:cubic-bezier(.55,0,.85,.45)}100%{transform:translate3d(0,var(--e),0)}}
+@keyframes gslimer{0%,52%{opacity:0;transform:translate3d(0,-70%,0)}60%{opacity:1;transform:translate3d(0,-35%,0)}86%{opacity:1;transform:translate3d(0,0,0)}100%{opacity:0;transform:translate3d(0,8%,0)}}
+.g-rv{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s cubic-bezier(.2,.8,.2,1)}
+.g-rv.g-in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.g-shine,.g-slime,.g-slime-r{display:none!important}.g-rv{opacity:1!important;transform:none!important}}

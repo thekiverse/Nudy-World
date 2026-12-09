@@ -1,0 +1,11 @@
+/* fix741 (Ki 7:40 PM Oct 19 2026: "better tv — pde new chain stack"). Home room tiles only.
+   TV ROOM: a sleek glossy black flat-screen (real bevel, glass sheen, stand) with the Halloween trailer crisp on the screen; no cartoon wood, no orange outline.
+   PDE: the approved stacked chains (real 4L chain + PDE chain on top), centered on dark red/black with a soft shadow, nothing cut off. */
+#rooms.nw3-rooms a.rm-tv{background:url(img/rm4-tv.webp?v=1) 50% 0/cover no-repeat #060608!important;border-color:#8e939b!important;--gl:rgba(255,255,255,.14)}
+#rooms.nw3-rooms a.rm-tv::after{background:linear-gradient(180deg,rgba(0,0,0,0) 70%,rgba(0,0,0,.55) 100%)!important}
+#rooms.nw3-rooms a.rm-pde{background:url(img/pdew/pde-stack.webp?v=1) 50% 2px/auto 86% no-repeat,radial-gradient(62% 58% at 50% 40%,rgba(200,16,26,.42),rgba(110,8,14,.18) 55%,transparent 78%),linear-gradient(180deg,#1a0607 0%,#0b0304 55%,#030202 100%)!important;border-color:#c9ced5!important;--gl:rgba(225,20,28,.45)}
+#rooms.nw3-rooms a.rm-pde::after{background:radial-gradient(70% 55% at 0% 100%,rgba(0,0,0,.85),rgba(0,0,0,.45) 45%,transparent 75%)!important}
+@media (max-width:760px){
+#rooms.nw3-rooms a.rm-tv{background:url(img/rm4-tv.webp?v=1) 50% 0/80% auto no-repeat,#060608!important}
+#rooms.nw3-rooms a.rm-pde{background-position:70% 2px,0 0,0 0!important;background-size:auto 82%,auto,auto!important}
+}

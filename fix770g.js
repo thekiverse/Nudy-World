@@ -1,0 +1,6 @@
+/* fix770g.js (Ki 9:16 PM Oct 19 2026): "Guess the Era ... the card should be multiple album covers, just like the background on the back of the game" / "Finish the Bar should have another card, multiple, just like Guess the Era". Both arcade cards become a collage of the real album covers (img/tc-guess770.webp, img/tc-bar770.webp; real covers only). Revert = drop this <script>. */
+(()=>{const C={guess:'tc-guess770.webp?v=1',bar:'tc-bar770.webp?v=1',jdmquiz:'tc-guess770.webp?v=1'};
+const st=document.createElement('style');st.textContent='.gtile.tc[data-game="guess"] .tc-badge,.gtile.tc[data-game="bar"] .tc-badge,.gtile.tc[data-game="jdmquiz"] .tc-badge{display:none!important}';document.head.appendChild(st);
+function run(){document.querySelectorAll('.gtile.tc[data-game="guess"],.gtile.tc[data-game="bar"],.gtile.tc[data-game="jdmquiz"]').forEach(t=>{if(t.dataset.k770)return;t.dataset.k770='1';const v='#050505 url(img/'+C[t.dataset.game]+') center 35%/cover no-repeat';
+ const cur=t.style.getPropertyValue('background')||'';if(t.dataset.tcbg)t.dataset.tcbg=v;if(cur.indexOf('url(')>=0||!t.dataset.tcbg)t.style.setProperty('background',v,'important')})}
+let q=0;new MutationObserver(()=>{if(q)return;q=1;requestAnimationFrame(()=>{q=0;run()})}).observe(document.documentElement,{childList:true,subtree:true});run();})();

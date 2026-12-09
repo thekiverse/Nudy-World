@@ -1,0 +1,2 @@
+/* fix769w (Ki 9:11 PM): Whack-a-Monster background zoomed out — whole backdrop shows, not blown up */
+.wk{background-size:cover,contain!important;background-repeat:no-repeat!important;background-position:center,center top!important}

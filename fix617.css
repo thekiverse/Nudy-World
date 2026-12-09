@@ -1,0 +1,11 @@
+/* fix617.css · NUDY WORLD round 4 (Ki 6:17 PM Oct 19 2026): Guess the Era + Finish the Bar cover many eras, so they play over a wall of the REAL album covers
+   (every era, official art), dimmed so the questions read — replacing the made-up glow/blue blobs. Websites by Ki. */
+.nwf-bg{background:linear-gradient(180deg,rgba(0,0,0,.74),rgba(0,0,0,.6) 45%,rgba(0,0,0,.82)),url(img/r4/era-mosaic.webp?v=1) 0 0/min(440px,70vw) auto repeat!important;animation:r4Mos 90s linear infinite}
+.nwf-bg i{display:none!important}
+@keyframes r4Mos{to{background-position:0 0,0 min(440px,70vw)}}
+@media (prefers-reduced-motion:reduce){.nwf-bg{animation:none}}
+.r4-music{position:fixed;right:14px;bottom:14px;z-index:2147483000;font:700 12px/1 system-ui,sans-serif;letter-spacing:.06em;color:#fff;background:rgba(0,0,0,.72);border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:9px 13px;cursor:pointer;max-width:70vw;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#gstage.r4-era{background:linear-gradient(180deg,rgba(0,0,0,.76),rgba(0,0,0,.62) 45%,rgba(0,0,0,.84)),url(img/r4/era-mosaic.webp?v=1) 0 0/min(440px,70vw) auto repeat!important;animation:r4Mos 90s linear infinite}
+
+/* r4 (Ki 6:33 "the paradise cut off"): the Paradise Dive card shows the cover's whole PARADISE lettering; the round badge would sit on the P */
+.gtile[data-game="pdive"] .tc-badge{display:none!important}

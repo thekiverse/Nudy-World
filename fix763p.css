@@ -1,0 +1,8 @@
+/* fix763p (Oct 19 8:40 PM, Ki): 4L chain OFF the PDE page header + PDE room tile — PDE chain only (clean cut v5, top cropped so both strands run up under the top bar: no strand ends; padded right so the pendant is centered). */
+.pdz-dangle{overflow:hidden}
+.pdz-sway{width:min(310px,80vw)!important}
+.pdz-sway .pdz-ch{margin-top:-8px}
+@media(min-width:720px){.pdz-sway{width:350px!important}}
+@media(min-width:1100px){.pdz-sway{width:400px!important}}
+.pdz-sway .pdew-gl.g1{left:28%;top:62%}.pdz-sway .pdew-gl.g2{left:72%;top:55%}.pdz-sway .pdew-gl.g3{left:50%;top:80%}
+#rooms.nw3-rooms a.rm-pde,.nw3-rooms a.rm-pde{background-image:url(img/pdew/pde-chain-v5c.webp?v=1),radial-gradient(62% 58% at 50% 40%,rgba(200,16,26,.42),rgba(110,8,14,.18) 55%,transparent 78%),linear-gradient(180deg,#1a0607 0%,#0b0304 55%,#030202 100%)!important;background-position:70% 0,0 0,0 0!important}

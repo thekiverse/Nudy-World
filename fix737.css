@@ -1,0 +1,12 @@
+/* fix737 (Ki 7:37 PM Oct 19): every green title word = the exact NOW · 2026 look (fix543 .nw-gloss-t recipe).
+   The old TIMELINE/MERCH words inherited the h2's dark 0 3px text-shadow, which shows through the clear fill as dark stripes,
+   and the inline line box stretched the gradient. Same gradient, same crisp drop-shadows, no text-shadow, glyph-tight box. */
+html body .f639-tl.f639-tl.f639-tl{
+ display:inline-block;line-height:1;vertical-align:baseline;
+ background-image:var(--sl-text,linear-gradient(180deg,#f4ffdc 0%,#bdf466 16%,#78d426 36%,#3f9f0e 58%,#1f6d04 80%,#114e00 100%))!important;
+ background-color:transparent!important;background-size:100% 100%!important;background-repeat:no-repeat!important;
+ -webkit-background-clip:text!important;background-clip:text!important;
+ -webkit-text-fill-color:transparent!important;color:#5fbf1c!important;
+ text-shadow:none!important;-webkit-text-stroke:0!important;
+ filter:drop-shadow(0 1px 0 rgba(0,26,0,.95)) drop-shadow(0 3px 3px rgba(0,0,0,.6)) drop-shadow(0 0 10px rgba(80,180,25,.25))!important;
+ animation:none!important}

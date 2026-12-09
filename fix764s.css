@@ -1,0 +1,7 @@
+/* fix764s (Ki 8:46 PM Oct 19 2026): the Just Doin Me world's background = the cleaned Nudy's Nightmare flyer (img/nightmare-clean762.webp:
+   title + date removed, sky and red filled, Nudy's head untouched). Phone: fills the screen (cover, anchored top). Laptop: the whole flyer
+   at its own size, centred, never blown up, dark red fill on both sides. Only the world page background changes; cards, countdown, games untouched. */
+html body .world.era-just-doin-me::before,html body .world.tex-bandana::before{background:linear-gradient(180deg,rgba(18,0,3,.26) 0%,rgba(18,0,3,.06) 30%,rgba(18,0,3,.10) 60%,rgba(10,0,2,.55) 100%),url(img/nightmare-clean762.webp?v=1) center top/cover no-repeat,#1c0004!important}
+@media(min-width:720px){
+ html body .world.era-just-doin-me::before,html body .world.tex-bandana::before{background:linear-gradient(180deg,rgba(18,0,3,.20) 0%,rgba(18,0,3,.04) 35%,rgba(10,0,2,.45) 100%),url(img/nightmare-clean762.webp?v=1) center top/auto 100% no-repeat,radial-gradient(60% 80% at 50% 40%,#3a0508 0%,#1c0004 60%,#0a0001 100%)!important}
+}

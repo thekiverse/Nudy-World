@@ -1,0 +1,15 @@
+/* bp4v (Ki 4:31 "Better": real image on the 21 reel card) */
+.cz-ig-reel>a{position:relative;display:block;border-radius:14px;overflow:hidden}
+.cz-ig-reel img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;object-position:50% 20%}
+.cz-ig-play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:rgba(0,0,0,.55);border:2px solid rgba(255,255,255,.85);color:#fff;font:400 18px/42px system-ui,sans-serif;text-align:center;padding-left:3px;box-sizing:border-box;pointer-events:none;box-shadow:0 4px 16px rgba(0,0,0,.6)}
+.cz-igg{vertical-align:-2px;margin-right:3px}
+
+/* bp4x (Ki 5:02 "Cleaner cut out"): silver lettering + ribbon only, transparent, on the card's dark ground */
+.nnm-ttl{max-width:400px;margin:2px auto 0;padding:0 6px}
+.nnm-ttl img{filter:drop-shadow(0 4px 8px rgba(0,0,0,.85)) drop-shadow(0 0 16px rgba(255,235,235,.22))!important}
+
+/* bp4x: per-world Social Pack (Ki's own title art on top, then the two buttons) */
+.wkit{margin:4px 0 26px}.wkit .kit-h{margin-bottom:10px}
+.wkit .wk-art{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;border-radius:14px;box-shadow:0 8px 26px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.08)}
+.wkit .nkprev{display:none!important}
+.nnm-ttl{position:relative;padding:18px 8px 14px;background:radial-gradient(ellipse 50% 50% at 50% 50%,rgba(6,0,3,.96) 0%,rgba(6,0,3,.92) 62%,rgba(6,0,3,.5) 86%,rgba(6,0,3,0) 100%)}

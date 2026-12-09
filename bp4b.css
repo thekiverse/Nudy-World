@@ -1,0 +1,43 @@
+/* bp4b.css · NUDY WORLD (Oct 19 2026) — social brand icons + JDM flower band removed + PDE full-site buttons */
+/* ---------- social icons ---------- */
+a.nwsi{text-decoration:none}
+a.nwsi-only{display:inline-flex!important;align-items:center;justify-content:center;width:48px!important;min-width:48px;height:48px!important;min-height:48px;padding:0!important;border-radius:50%!important;background:radial-gradient(circle at 35% 30%,#1d2a17,#050805 70%)!important;border:1.5px solid rgba(57,255,20,.55)!important;box-shadow:0 0 14px -4px rgba(57,255,20,.55),inset 0 1px 0 rgba(255,255,255,.08);color:#fff!important;font-size:0!important;line-height:0;flex:0 0 auto;transition:transform .15s,box-shadow .15s}
+a.nwsi-only:hover,a.nwsi-only:focus-visible{transform:translateY(-2px);box-shadow:0 0 22px -2px rgba(57,255,20,.8)}
+a.nwsi-only .nwsi-svg{width:22px;height:22px;fill:currentColor}
+.nwsi-i{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;margin-right:8px;vertical-align:-5px;flex:0 0 auto}
+.nwsi-i .nwsi-svg{width:20px;height:20px;fill:currentColor}
+a.nwsi-w{display:inline-flex;align-items:center;gap:0}
+a.nwsi-w>.nwsi-i{margin-right:8px}
+.nwsi-sm .nwsi-i{margin:6px auto 0;width:26px;height:26px}.nwsi-sm .nwsi-i .nwsi-svg{width:24px;height:24px}
+/* brand tints on hover/focus */
+a.nwsi-instagram.nwsi-only{color:#fff!important;background:radial-gradient(circle at 30% 107%,#fdf497 0%,#fd5949 45%,#d6249f 60%,#285AEB 90%)!important;border-color:rgba(255,255,255,.35)!important;box-shadow:0 0 14px -4px rgba(214,36,159,.7)}
+a.nwsi-x.nwsi-only{background:#000!important;border-color:rgba(255,255,255,.45)!important}
+a.nwsi-tiktok.nwsi-only{background:#000!important;border-color:#25F4EE!important;box-shadow:2px 0 0 #FE2C55,0 0 14px -4px rgba(37,244,238,.7)}
+a.nwsi-youtube.nwsi-only{background:#FF0000!important;border-color:rgba(255,255,255,.35)!important}
+a.nwsi-spotify.nwsi-only{background:#000!important;color:#1ED760!important;border-color:#1ED760!important}
+a.nwsi-applemusic.nwsi-only{background:linear-gradient(180deg,#FA57C1,#FA233B)!important;border-color:rgba(255,255,255,.35)!important}
+a.nwsi-facebook.nwsi-only{background:#0866FF!important;border-color:rgba(255,255,255,.35)!important}
+a.nwsi-soundcloud.nwsi-only{background:#FF5500!important;border-color:rgba(255,255,255,.35)!important}
+.links:has(a.nwsi-only){display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center}
+.pdew-lk:has(a.nwsi-only){display:flex!important;flex-direction:row!important;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center}
+.pdew-lk a.nwsi-w{flex:1 1 100%}
+.pdew-lk a.nwsi-only{flex:0 0 48px!important}
+@media (prefers-reduced-motion:reduce){a.nwsi-only{transition:none}}
+
+/* ---------- JDM (bandana) era: flower band removed (Ki 12:48 AM "Fix them flowers that's ugly") ---------- */
+.world.tex-bandana{background:linear-gradient(180deg,#4a0206 0,#2a0104 420px,#0d0001 900px,#000 100%)!important}
+.world.tex-bandana::before,html.bp4-deep .world.tex-bandana::before{background:linear-gradient(180deg,rgba(90,2,8,.55) 0,rgba(40,0,4,.35) 380px,rgba(0,0,0,0) 760px)!important;filter:none!important;opacity:1!important}
+.world.tex-bandana::after{display:none!important}
+html.bp4-deep .world.tex-bandana .wrap,.world.tex-bandana .wrap{background:none!important}
+.world.tex-bandana .ktrk{background:rgba(0,0,0,.75)!important;border:1px solid rgba(255,255,255,.3)!important;color:#fff!important}
+
+/* ---------- PDE: buttons to the full PDE World site ---------- */
+.pdew-enter small.pdew-full{display:block;font:600 12px/1.2 system-ui,sans-serif;letter-spacing:.04em;text-transform:none;opacity:.8;margin-top:4px}
+a.pdew-enter{flex-direction:column}
+.pdew-cta{text-align:center;margin:18px 16px 26px}
+a.pdew-full-btn{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;min-height:64px;width:min(100%,420px);padding:14px 22px;border-radius:16px;background:linear-gradient(180deg,#39ff14,#1fb800);color:#041000!important;font:400 clamp(22px,6.4vw,30px)/1.05 Anton,Impact,sans-serif;letter-spacing:.03em;text-decoration:none;box-shadow:0 0 0 2px #000,0 0 26px -2px rgba(57,255,20,.75),inset 0 1px 0 rgba(255,255,255,.5)}
+a.pdew-full-btn small{font:600 12.5px/1.25 system-ui,sans-serif;letter-spacing:.02em;margin-top:5px;color:#0b2a02}
+a.pdew-full-btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+
+/* PDE chain credit */
+.pdew-cr{text-align:center;font:600 11px/1.3 system-ui,sans-serif;color:rgba(255,255,255,.55);margin:2px 0 6px;letter-spacing:.02em}

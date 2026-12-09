@@ -1,0 +1,18 @@
+/* fix777e (Ki 10:03 PM Oct 19 2026): (1) "those drops at the top of the entry page, it's still fat circles instead of teardrops" — the entry
+   canvas drips (intro.js, line-level e777) are now thin necks swelling into a teardrop bulb, and the fix761 letter/button drips get a slimmer,
+   longer teardrop (narrow neck, rounded bulb at the bottom). (2) "Why is your background on the EA MONSTER world so zoomed in… you do got the
+   yellow light up there like I want": the world background was a tall strip cut from a tiny corner of the cover, then blown up with `cover`.
+   Now the WHOLE real EA MONSTER cover shows (never above its native 800px), the same cover blurred/dark fills the edges, the yellow light glow
+   stays at the top. Revert = drop the fix777e <link> (and restore intro.js from backup). */
+html body span.k761>s>i{left:-1.25px!important;width:2.5px!important}
+html body span.k761>s>b{width:7px!important;height:19px!important;left:-3.5px!important;
+ -webkit-clip-path:path('M3.5 0C3.6 3 6.6 11.2 6.6 15.9A3.1 3.1 0 0 1 .4 15.9C.4 11.2 3.4 3 3.5 0Z')!important;
+ clip-path:path('M3.5 0C3.6 3 6.6 11.2 6.6 15.9A3.1 3.1 0 0 1 .4 15.9C.4 11.2 3.4 3 3.5 0Z')!important}
+html body .world.era-ea-monster::before{background:
+ radial-gradient(80% 36% at 50% 0,rgba(255,221,70,.42) 0%,rgba(255,196,40,.17) 45%,rgba(255,196,40,0) 78%) 0 0/100% 100% no-repeat,
+ linear-gradient(180deg,rgba(6,9,3,0) 0%,rgba(6,9,3,.12) 55%,rgba(6,9,3,.5) 100%) 0 0/100% 100% no-repeat,
+ url(img/cover-ea-monster.webp) 50% 56px/min(800px,100vw,calc(100vh - 56px)) auto no-repeat,
+ url(img/wbg/ea-monster-ext777.webp) center/cover no-repeat,#11130a!important}
+
+/* BB 10:40 Ki: no green light behind the entry box (it showed a black box edge) — plain black */
+#intro{background:#000!important}

@@ -1,0 +1,26 @@
+/* fix-gal1022.css (Ki 1:54 AM Oct 22 2026, WhatsApp: "Fix Gallery" -- two bugs from her phone screenshots)
+   Nothing in fix761.js/.css, nw-gallery.js, blueprint.js or slime-drips.css is edited; this file only adds
+   two narrow, targeted overrides, loaded last.
+
+   BUG 1 -- THE GALLERY: the baked art (img/t/home-gallery.webp) has old flat-topped drip stubs baked under
+   the letters (see fix761.css comment "baked blob drips clipped by fix761.js"). fix761.js hides them with a
+   JS-computed clip-path, but that computation runs on a canvas read of the decoded image and is not always
+   in place at first paint/on every device -- when it is not, the raw baked stub shows through as a hard
+   rectangular band under the word with just a drip tip poking out past its edge, exactly as reported. This
+   sets the SAME clip (0 / 0 / 40.5% / 0, matched to the art) directly in CSS as a floor: it renders correctly
+   from the first frame, and fix761.js's own inline style (set once its canvas read completes) still wins and
+   can refine it further, same as before. THE GALLERY's art and procedural drips are otherwise untouched.
+*/
+/* v2 2:17 AM: art rebuilt with real logo slime drips (img/t/home-gallery.webp; original in files/site-backups/2026-10-22-nudy-gallery-fix/home-gallery.ORIG.webp), so no clip at all */
+html body h2.sec.hart img.tart-img.t-gallery{clip-path:none!important;-webkit-clip-path:none!important}
+
+/* BUG 2 -- INTERVIEWS (and the same pattern wherever else it occurs): fix761.js puts a falling slime drip
+   under every h2's .f639-tl span site-wide ("every big green word/button"), which is right for the big
+   display headings (THE GALLERY, THE ARCADE, HIS TIMELINE, NUDY MERCH, ...) that have real room below them.
+   A handful of plain inline section labels (h2.sec) sit only 4-6px above their own <p class="lead"> copy, so
+   that same drip -- sized for a big heading, falling ~190px -- reads as a stray thin green line hanging into
+   the paragraph text below. Checked every h2 with a drip on the live site: this exact shape (heading
+   immediately followed by p.lead) is INTERVIEWS, FAN WALL and HIS TIMELINE (and IN HIS WORDS); every other
+   drip (GALLERY, ARCADE, MERCH, LATEST DROPS, JOIN NUDY WORLD, COUSINS, THE FAN WALL, SOCIAL PACK, ...),
+   which is followed by a div/figure/link rather than running text, is untouched. */
+h2.sec:has(+ p.lead) > .k761{display:none!important}

@@ -1,0 +1,6 @@
+/* fix765d (Ki Oct 19 2026 ~8:50–8:56 PM): drips sit BEHIND letters, buttons and pictures — fix765d.js lifts the content below each
+   dripping heading above the drip layer (or shortens that one drip). Here: the EA MONSTER card's drips were only thin necks because the
+   card's ".lbl b" sizing squashed each teardrop to 0px wide — restore the fix761 teardrop size inside cards so the EA MONSTER sign drips
+   for real (same fix761 look, its lighter EA green). Revert = drop the two fix765d tags. */
+html body .k761>s>b{width:11px!important;min-width:11px!important;max-width:none!important;height:16px!important;min-height:0!important;max-height:none!important;margin:0!important;padding:0!important;border:0!important;flex:none!important;font-size:0!important;line-height:0!important;box-sizing:content-box!important;left:-5.5px!important;top:0!important}
+html body .k761>s>i{min-width:0!important;max-width:none!important;margin:0!important;padding:0!important;border:0!important;flex:none!important;box-sizing:content-box!important}

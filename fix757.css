@@ -1,0 +1,4 @@
+/* fix757 · Ki 7:57 PM Oct 19: the Paradise card's PARADISE sign goes back to its real RED lettering, on the solid sky blue that sits behind it at the top of the cover (#96ebff sampled from cover-paradise.webp) — "take the top and put it at the bottom". Revert = drop this <link> + fix757.js. */
+html body .wcard[href="#/world/paradise"] .lbl{background:#96ebff!important;background-image:none!important}
+html body .wcard[href="#/world/paradise"] .lbl img.t-title{filter:none!important;-webkit-filter:none!important;opacity:1!important}
+html body .wcard[href="#/world/paradise"] .lbl small{color:#063b3d!important;text-shadow:none!important}

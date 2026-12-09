@@ -1,0 +1,4 @@
+/* fix816s.css (Ki 2:15 AM Oct 20: "Too much white came in with the Pi'erre page with the clouds in the world.")
+   Sli'merre world page ONLY: same cloud image (img/sl-sky3.webp), a soft Sli'merre-blue tint over it so the clouds read as clouds, not a white wash.
+   Replaces fix543's whitening overlay. Undo: remove the fix816s.css <link> from index.html. */
+html body .world.era-slimerre::before{background:linear-gradient(180deg,rgba(26,78,186,.40),rgba(14,50,150,.50)),url(img/sl-sky3.webp?v=2) center top/cover no-repeat,#5f8fd8!important}

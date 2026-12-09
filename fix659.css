@@ -1,0 +1,16 @@
+/* fix659 · candid/funny Nudy clips inside each world's WATCH area: vertical 9:16 cards, thumbnail = button */
+#app .f659{margin:22px 0 4px;clear:both}
+#app .f659-h{margin:0 0 12px;text-align:center;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(22px,4.6vw,34px);letter-spacing:3px;line-height:1.1;text-transform:uppercase}
+#app .f659-h .f659-w{color:#fff;-webkit-text-fill-color:#fff;text-shadow:0 2px 0 rgba(0,0,0,.6)}
+#app .f659-h .f659-g{background-image:var(--sl-text,linear-gradient(180deg,#f4ffdc 0%,#bdf466 16%,#78d426 36%,#3f9f0e 58%,#1f6d04 80%,#114e00 100%));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:#5fbf1c;filter:drop-shadow(0 2px 0 rgba(0,0,0,.55)) drop-shadow(0 0 10px rgba(80,190,30,.25))}
+#app .f659-row{display:grid;grid-auto-flow:column;grid-auto-columns:42%;gap:10px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;padding:2px 2px 10px;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+#app .f659-c{position:relative;display:block;aspect-ratio:9/16;width:100%;border:0;padding:0;margin:0;border-radius:14px;overflow:hidden;background:#000;cursor:pointer;scroll-snap-align:start;box-shadow:0 0 0 2px rgba(120,212,38,.55),0 8px 20px rgba(0,0,0,.5);transition:transform .18s ease,box-shadow .18s ease;-webkit-tap-highlight-color:transparent}
+#app .f659-c img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%;display:block}
+#app .f659-c::before{content:"";position:absolute;left:50%;top:44%;width:46px;height:46px;transform:translate(-50%,-50%);border-radius:50%;background:rgba(0,0,0,.45) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 6.5v11l9-5.5z' fill='%23fff'/%3E%3C/svg%3E") 55% 50%/24px no-repeat;border:2px solid rgba(255,255,255,.85);z-index:2;pointer-events:none;backdrop-filter:blur(2px)}
+#app .f659-cap{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:34px 9px 9px;background:linear-gradient(transparent,rgba(0,0,0,.88) 55%);text-align:left;color:#fff;font:600 12.5px/1.25 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+#app .f659-cap b{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font-weight:700}
+#app .f659-cap i{display:block;margin-top:3px;font-style:normal;font-size:11px;opacity:.75}
+@media(hover:hover){#app .f659-c:hover{transform:translateY(-3px);box-shadow:0 0 0 2px rgba(170,240,90,.9),0 12px 26px rgba(0,0,0,.6)}}
+#app .f659-c:focus-visible{outline:3px solid #bdf466;outline-offset:2px}
+@media(min-width:720px){#app .f659-row{grid-auto-flow:row;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));overflow:visible;scroll-snap-type:none}}
+@media(min-width:1100px){#app .f659-row{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}}

@@ -1,0 +1,14 @@
+/* bp4u (Ki 4:22 "Better cards", 4:23 "Exact title of flyer") */
+.nw3-rooms .rm{min-height:0!important;aspect-ratio:480/392;padding:12px 13px!important;border-width:1.5px!important;background-size:cover!important;background-repeat:no-repeat!important;isolation:isolate;box-shadow:0 0 0 1px rgba(0,0,0,.6),0 0 16px var(--gl,rgba(80,255,80,.28)),inset 0 0 18px rgba(0,0,0,.35);transition:transform .15s}
+.nw3-rooms .rm:active{transform:scale(.97)}
+.nw3-rooms .rm::before{content:none!important;display:none!important}
+.nw3-rooms .rm::after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:linear-gradient(180deg,rgba(0,0,0,0) 38%,rgba(0,0,0,.55) 66%,rgba(0,0,0,.9) 100%)}
+.nw3-rooms .rm b,.nw3-rooms .rm small{z-index:1;text-shadow:0 2px 4px #000,0 0 10px rgba(0,0,0,.9)}
+.nw3-rooms .rm small{color:#f1f1ea!important;font-size:12.5px;line-height:1.25}
+.nw3-rooms .rm-tv{background:url(img/rm2-tv.webp?v=1) 50% 0/cover no-repeat #1a0c04!important;border-color:#ff8a2a!important;--gl:rgba(255,138,42,.45)}
+.nw3-rooms .rm-tv::after{background:linear-gradient(180deg,rgba(0,0,0,0) 62%,rgba(20,8,2,.55) 100%)}
+.nw3-rooms .rm-lt{background:var(--lt,url(img/feed/DeVCXAihj58.webp)) 50% 0/cover no-repeat #050605!important;border-color:#5cff3a!important;--gl:rgba(92,255,58,.42)}
+.nw3-rooms .rm-pde{background:url(img/rm3-pde.webp?v=1) 50% 50%/cover no-repeat #033a3c!important;border-color:#2de0d0!important;--gl:rgba(45,224,208,.45)}
+.nw3-rooms .rm-ft{background:url(img/rm2-collabs.webp?v=1) 50% 0/cover no-repeat #2a0606!important;border-color:#ff3b3b!important;--gl:rgba(255,59,59,.45)}
+.nnm-ttl{margin:-6px auto 0;max-width:430px;line-height:0}
+.nnm-ttl img{display:block;width:100%;height:auto;filter:drop-shadow(0 6px 14px rgba(0,0,0,.55))}
