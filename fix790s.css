@@ -1,0 +1,6 @@
+/* fix790s.css v3 · slime drip page transition (see fix790s.js). Motion is driven per frame by fix790s.js (transform/opacity only). */
+.s790{position:fixed;left:0;top:0;width:100vw;height:100vh;z-index:9500;pointer-events:none;overflow:hidden;contain:strict;will-change:transform,opacity}
+.s790 canvas{position:absolute;display:block;pointer-events:none;will-change:transform;backface-visibility:hidden}
+.s790-b{z-index:2}
+.s790-d{position:absolute;inset:0;z-index:1}
+@media (prefers-reduced-motion:reduce){.s790{display:none!important}}

@@ -1,0 +1,26 @@
+/* NUDY WORLD game-over fit + no tap highlight (gofit g2). Ki 8:37 + 8:41 AM Oct 20 2026: "Buttons cut off", blue highlight on double tap. Ki 2:45 PM Oct 20: "remove the slime era title and just leave the album cover". Websites by Ki. */
+/* game-over card: the era title artwork is gone, only the album cover stays (every era game) */
+.cl-msg.cl-endm .cl-end img.cl-ttl,.cl-end img.cl-ttl{display:none!important}
+/* the end card uses the whole visible height above the TOP 10 bar when it does not fit in the play area */
+.cl-msg.cl-endm.nwgo-x{position:fixed;left:0;right:0;top:var(--nwgo-t,0px);bottom:var(--nwgo-b,0px);inset:var(--nwgo-t,0px) 0 var(--nwgo-b,0px) 0;z-index:6}
+/* last resort only (cover already down to its floor): the card scrolls instead of cutting buttons off */
+.cl-msg.cl-endm .cl-end.nwgo-sc{overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+/* still too tall: tighter spacing first, the cover keeps its size */
+.cl-end.nwgo-t1{padding-top:10px;padding-bottom:10px}
+.cl-end.nwgo-t1 .cl-cv{margin-bottom:6px}
+.cl-end.nwgo-t1 .cl-why{margin-bottom:5px}
+.cl-end.nwgo-t1 .cl-chips{margin-bottom:7px}
+.cl-end.nwgo-t1 .cl-row{margin-top:6px}
+/* only if it still does not fit: the cover comes down just enough (never a tiny thumb) */
+.cl-end.nwgo-cv .cl-cv{width:var(--nwgo-cv,120px)!important}
+/* other end panels (classic games): scroll inside the play area instead of cutting off */
+#gstage .gmsg.nwgo-s,#gstage .nwlv-o.nwgo-s{justify-content:flex-start;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding-bottom:var(--nwgo-b,20px)}
+#gstage .nwgo-s>:first-child{margin-top:auto}
+#gstage .nwgo-s>:last-child{margin-bottom:auto}
+/* no blue tap box / selection / double-tap zoom inside the games */
+.cl-ov,.cl-ov *,#gover,#gover *,.nwlb-sheet,.nwlb-sheet *{-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none}
+.cl-ov,#gover,#gover canvas,.cl-ov canvas,#gstage,.cl-stage,.cl-msg,.gmsg{-webkit-user-select:none;user-select:none}
+.cl-ov button,#gover button,.nwlb-sheet button,#gstage,#gover canvas{touch-action:manipulation}
+.cl-ov canvas,#gover canvas,#gstage,.cl-stage,.cl-msg,.cl-end,.cl-card,.gmsg{outline:none}
+.cl-ov :focus:not(:focus-visible),#gover :focus:not(:focus-visible),.nwlb-sheet button:focus:not(:focus-visible){outline:none}
+.cl-ov input,.cl-ov textarea,#gover input,#gover textarea,.nwlb-sheet input{-webkit-user-select:text;user-select:text;-webkit-touch-callout:default}

@@ -1,0 +1,8 @@
+/* fix792e (Ki 12:05 AM Oct 20 2026): "why is that black box still there on that screen?" — entry screen.
+   The box was the TAP TO ENTER drip layer (.k761, built by fix761.js): it copies the button's animations, including iglow,
+   which animates a 40px green box-shadow. On the layer (button width x ~295px tall, running below the button) that drew a
+   pulsing green glow around a tall rectangle with black inside: the black box with the green light behind it.
+   The drip layer keeps its drips and pop; it just never draws a shadow. Backgrounds untouched. Also Ki's rule "no green light on the entry": the logo's green 24px glow (fix519) is off; its soft dark drop shadow stays.
+   Revert = drop the fix792e tag. */
+html body #intro .k761{box-shadow:none!important}
+html body #intro .ilogo{filter:drop-shadow(0 10px 12px rgba(0,0,0,.6))!important}
